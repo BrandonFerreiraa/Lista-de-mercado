@@ -1,0 +1,122 @@
+/* Estilo geral */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 500px;
+  width: 100%;
+  background: #fff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+/* Formulário */
+.form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.form input, .form button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form input[type="number"] {
+  width: 60px;
+  text-align: center;
+}
+
+.form input[type="text"] {
+  flex: 1;
+}
+
+.form button {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #218838;
+}
+
+/* Lista */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+li.pego span {
+  text-decoration: line-through;
+  color: #999;
+}
+
+/* Botões */
+.actions {
+  display: flex;
+  gap: 5px;
+}
+
+.actions button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-pego {
+  background: #007bff;
+  color: #fff;
+}
+
+.btn-pego:hover {
+  background: #0069d9;
+}
+
+.btn-excluir {
+  background: #dc3545;
+  color: #fff;
+}
+
+.btn-excluir:hover {
+  background: #c82333;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .form {
+    flex-direction: column;
+  }
+
+  .form input, .form button {
+    width: 100%;
+  }
+}
